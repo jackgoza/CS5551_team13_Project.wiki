@@ -14,7 +14,9 @@ Finally we reached further than planned and integrated ICP 6 into the project in
 
 ![](https://github.com/spexican924/CS5551_team13_Project/blob/master/screens/registered.png)
 
-All in all this was a good increment for our team as we accomplished more than we expected, and were able to stand up the mobile app with the basic structure/important features mostly in place.
+All in all this was a good increment for our team as we accomplished more than we expected, and were able to stand up the mobile app with the basic structure/important features mostly in place. I focused the majority of my efforts on establishing the code base/standing up the app/integrating oauth and the camera. Hongkun Jin focused on UI design and mockups, UML, wireframes, and UI implementation in a starter app for porting. Unfortunately, our two classmates, Joshmitha Tammerhardy and Anusha Jasti did not contribute to this iteration as fully as they could have. They were tasked with API integration and proof of concepting. They contributed 0 documentation or diagrams, and 70 lines of code. The api integration does not currently work, and it was not placed in the app but rather in a loose html file in the repo. A team meeting has been called for Tuesday, 2 Oct 2018 to ensure responsibility is more evenly distributed.
+
+
 
 Code link:
 https://github.com/spexican924/CS5551_team13_Project/commit/58b54aa2f8ecd300794dddaad41c628ca9601b35
